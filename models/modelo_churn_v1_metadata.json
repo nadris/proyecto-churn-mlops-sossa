@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "autor": "Never Adrian Sossa",
+  "fecha_entrenamiento": "2026-06-14T02:34:34Z",
+  "algoritmo": "RandomForestClassifier",
+  "variables": [
+    "edad",
+    "salario",
+    "productos"
+  ],
+  "rango_variables": {
+    "edad": {
+      "min": 18,
+      "max": 65
+    },
+    "salario": {
+      "min": 1800,
+      "max": 9000
+    },
+    "productos": {
+      "min": 1,
+      "max": 5
+    }
+  },
+  "metricas": {
+    "accuracy": 0.7176,
+    "precision": 0.7323,
+    "recall": 0.7316,
+    "f1_score": 0.7319
+  },
+  "archivo_modelo": "modelo_churn_v1.joblib"
+}
