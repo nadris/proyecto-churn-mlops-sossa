@@ -1,10 +1,14 @@
 __pycache__/
 *.pyc
 *.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 .venv/
 venv/
 .env
+.env.*
 
 .ipynb_checkpoints/
 
@@ -12,3 +16,10 @@ models/*.pkl
 models/modelo_churn_v1.joblib
 
 .DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+credentials.json
+secrets.json
